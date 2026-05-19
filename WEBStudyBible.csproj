@@ -1,0 +1,355 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+      <Content Include="BibleData\web-eng_usfm\**\*.*">
+	      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="BibleData\eng-web_usfm\NT\70-MATeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\71-MRKeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\72-LUKeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\73-JHNeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\74-ACTeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\75-ROMeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\76-1COeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\77-2COeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\78-GALeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\79-EPHeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\80-PHPeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\81-COLeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\82-1THeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\83-2THeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\84-1TIeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\85-2TIeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\86-TITeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\87-PHMeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\88-HEBeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\89-JASeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\90-1PEeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\91-2PEeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\92-1JNeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\93-2JNeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\94-3JNeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\95-JUDeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\NT\96-REVeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\00-FRTeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\02-GENeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\03-EXOeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\04-LEVeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\05-NUMeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\06-DEUeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\07-JOSeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\08-JDGeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\09-RUTeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\10-1SAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\106-GLOeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\11-2SAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\12-1KIeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\13-2KIeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\14-1CHeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\15-2CHeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\16-EZReng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\17-NEHeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\18-ESTeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\19-JOBeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\20-PSAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\21-PROeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\22-ECCeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\23-SNGeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\24-ISAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\25-JEReng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\26-LAMeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\27-EZKeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\28-DANeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\29-HOSeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\30-JOLeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\31-AMOeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\32-OBAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\33-JONeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\34-MICeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\35-NAMeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\36-HABeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\37-ZEPeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\38-HAGeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\39-ZECeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\40-MALeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\41-TOBeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\42-JDTeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\43-ESGeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\45-WISeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\46-SIReng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\47-BAReng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\52-1MAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\53-2MAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\54-1ESeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\55-MANeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\56-PS2eng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\57-3MAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\58-2ESeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\59-4MAeng-web.usfm" />
+    <None Remove="BibleData\eng-web_usfm\OT\66-DAGeng-web.usfm" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="BibleData\eng-web_usfm\NT\70-MATeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\71-MRKeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\72-LUKeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\73-JHNeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\74-ACTeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\75-ROMeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\76-1COeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\77-2COeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\78-GALeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\79-EPHeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\80-PHPeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\81-COLeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\82-1THeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\83-2THeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\84-1TIeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\85-2TIeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\86-TITeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\87-PHMeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\88-HEBeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\89-JASeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\90-1PEeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\91-2PEeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\92-1JNeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\93-2JNeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\94-3JNeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\95-JUDeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\NT\96-REVeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\00-FRTeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\02-GENeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\03-EXOeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\04-LEVeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\05-NUMeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\06-DEUeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\07-JOSeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\08-JDGeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\09-RUTeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\10-1SAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\106-GLOeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\11-2SAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\12-1KIeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\13-2KIeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\14-1CHeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\15-2CHeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\16-EZReng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\17-NEHeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\18-ESTeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\19-JOBeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\20-PSAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\21-PROeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\22-ECCeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\23-SNGeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\24-ISAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\25-JEReng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\26-LAMeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\27-EZKeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\28-DANeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\29-HOSeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\30-JOLeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\31-AMOeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\32-OBAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\33-JONeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\34-MICeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\35-NAMeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\36-HABeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\37-ZEPeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\38-HAGeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\39-ZECeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\40-MALeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\41-TOBeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\42-JDTeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\43-ESGeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\45-WISeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\46-SIReng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\47-BAReng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\52-1MAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\53-2MAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\54-1ESeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\55-MANeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\56-PS2eng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\57-3MAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\58-2ESeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\59-4MAeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="BibleData\eng-web_usfm\OT\66-DAGeng-web.usfm">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

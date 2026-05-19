@@ -1,0 +1,22 @@
+bin/
+obj/
+.vs/
+BibleData/web-eng_usfm/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# App runtime data
+*.log
+
+# Optional: if you do not want local imported data committed
+bible_library.json
+settings.json
+notes.json
+references.json
+chapter_sections.json
+word_studies.json
+topical_studies.json
+thematic_studies.json
+curriculum_lessons.json
